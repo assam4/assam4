@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samvel Aslanyan — Resume</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --accent: #1a1a2e;
+      --accent-light: #16213e;
+      --highlight: #0f3460;
+      --ink: #1c1c1c;
+      --muted: #555;
+      --border: #d8dce4;
+      --bg: #f9fafb;
+      --tag-bg: #eef2ff;
+      --tag-fg: #3730a3;
+      --link: #2563eb;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+
+    .page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 32px rgba(0,0,0,.10);
+      overflow: hidden;
+    }
+
+    /* ── HEADER ─────────────────────────────── */
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 2.5rem 3rem 2rem;
+      position: relative;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+
+    header .tagline {
+      margin-top: .35rem;
+      font-size: 1rem;
+      color: rgba(255,255,255,.75);
+      font-weight: 400;
+    }
+
+    .contacts {
+      margin-top: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem 1.5rem;
+      font-size: .85rem;
+    }
+
+    .contacts a {
+      color: rgba(255,255,255,.88);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: .35rem;
+    }
+
+    .contacts a:hover { color: #fff; text-decoration: underline; }
+
+    .contacts .icon {
+      width: 16px; height: 16px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    /* ── BODY ────────────────────────────────── */
+    .body {
+      padding: 2.2rem 3rem;
+      display: grid;
+      grid-template-columns: 1fr 280px;
+      gap: 0 2.5rem;
+    }
+
+    /* ── SECTION ─────────────────────────────── */
+    section { margin-bottom: 2rem; }
+
+    h2 {
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--highlight);
+      border-bottom: 2px solid var(--highlight);
+      padding-bottom: .3rem;
+      margin-bottom: 1rem;
+    }
+
+    /* ── ENTRY ───────────────────────────────── */
+    .entry { margin-bottom: 1.3rem; }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: .1rem .5rem;
+    }
+
+    .entry-title {
+      font-weight: 600;
+      font-size: .97rem;
+    }
+
+    .entry-sub {
+      font-size: .85rem;
+      color: var(--muted);
+      margin-top: .1rem;
+    }
+
+    .entry-date {
+      font-size: .8rem;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .entry ul {
+      margin-top: .5rem;
+      padding-left: 1.1rem;
+      font-size: .88rem;
+      color: #333;
+    }
+
+    .entry ul li { margin-bottom: .25rem; }
+
+    /* ── TAGS ────────────────────────────────── */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .35rem;
+      margin-top: .55rem;
+    }
+
+    .tag {
+      background: var(--tag-bg);
+      color: var(--tag-fg);
+      border-radius: 4px;
+      font-size: .75rem;
+      font-weight: 500;
+      padding: .15rem .5rem;
+    }
+
+    /* ── SIDEBAR ─────────────────────────────── */
+    .sidebar { }
+
+    .skill-group { margin-bottom: 1.1rem; }
+
+    .skill-group-label {
+      font-size: .78rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: .4rem;
+    }
+
+    /* ── LINKS ───────────────────────────────── */
+    a { color: var(--link); }
+
+    @media (max-width: 640px) {
+      .body { grid-template-columns: 1fr; padding: 1.5rem 1.2rem; }
+      header { padding: 1.8rem 1.2rem 1.5rem; }
+      header h1 { font-size: 1.5rem; }
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ── HEADER ── -->
+  <header>
+    <h1>Samvel Aslanyan</h1>
+    <p class="tagline">Software Engineer &nbsp;·&nbsp; Systems &amp; Full-Stack</p>
+
+    <div class="contacts">
+      <a href="mailto:samaslanyan3@gmail.com">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+        samaslanyan3@gmail.com
+      </a>
+      <a href="https://github.com/assam4" target="_blank">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.484 2 12.021c0 4.428 2.865 8.184 6.839 9.504.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.605-3.369-1.342-3.369-1.342-.454-1.154-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.021C22 6.484 17.522 2 12 2z"/></svg>
+        github.com/assam4
+      </a>
+      <a href="https://www.linkedin.com/in/samvel-aslanyan-68679a309" target="_blank">
+        <svg class="icon" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        LinkedIn
+      </a>
+    </div>
+  </header>
+
+  <!-- ── BODY ── -->
+  <div class="body">
+
+    <!-- ═══ MAIN COLUMN ═══════════════════════ -->
+    <main>
+
+      <!-- Summary -->
+      <section>
+        <h2>Profile</h2>
+        <p style="font-size:.9rem;color:#333;">
+          Software engineer with a strong foundation in systems programming (C/C++20) and
+          hands-on experience building full-stack TypeScript applications.
+          Comfortable across the stack — from low-level memory management and data structures
+          to real-time WebSocket back-ends and cross-platform mobile/web frontends.
+          Currently deepening expertise through the 42 School C++ curriculum and
+          collaborative open-source work.
+        </p>
+      </section>
+
+      <!-- Projects -->
+      <section>
+        <h2>Projects</h2>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Blot Club</span>
+            <span class="entry-date">2025 – present</span>
+          </div>
+          <div class="entry-sub">
+            Real-time multiplayer Armenian Blot card game &nbsp;·&nbsp;
+            <a href="https://github.com/assam4/Blot_Club" target="_blank">github.com/assam4/Blot_Club</a>
+          </div>
+          <ul>
+            <li>Architected a pnpm + Turborepo monorepo spanning <strong>web, mobile, and server</strong> apps and five shared packages (types, game-logic, ui, api-client, config).</li>
+            <li>Built the back-end with <strong>Fastify 5</strong>: JWT + refresh-token auth, Argon2 password hashing, Google / Facebook / VK OAuth, rate limiting, CORS, and auto-generated Swagger docs.</li>
+            <li>Designed the <strong>PostgreSQL schema</strong> with Prisma ORM — users, OAuth accounts, refresh tokens, game rooms, and seats with proper indexes and constraints.</li>
+            <li>Implemented real-time gameplay over <strong>WebSockets</strong>; game rules and state transitions isolated in a framework-agnostic <code>game-logic</code> package.</li>
+            <li>Developed the <strong>Next.js App Router</strong> web client and an <strong>Expo React Native</strong> mobile client sharing UI components and types.</li>
+            <li>Wrote integration tests with <strong>Vitest + Supertest</strong>; enforced code quality with ESLint and Prettier across the monorepo.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">React Native</span>
+            <span class="tag">Fastify</span>
+            <span class="tag">WebSockets</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Prisma</span>
+            <span class="tag">JWT / OAuth</span>
+            <span class="tag">Turborepo</span>
+            <span class="tag">Vitest</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">B-Tree — C++20 Template Library</span>
+            <span class="entry-date">2025</span>
+          </div>
+          <div class="entry-sub">
+            <a href="https://github.com/assam4/B-Tree" target="_blank">github.com/assam4/B-Tree</a>
+          </div>
+          <ul>
+            <li>Implemented a generic B-Tree in <strong>modern C++20</strong> using concepts, constraints, and full template specialisation.</li>
+            <li>Designed a custom <code>WrapperType&lt;T&gt;</code> providing optional-like semantics, explicit conversions, and full comparison operators — enforced at compile-time via C++20 concepts.</li>
+            <li>Achieved <strong>O(log n)</strong> search and insertion with automatic node splitting and rebalancing; memory managed exclusively through <strong>RAII / smart pointers</strong>.</li>
+            <li>Comprehensive test suite covers edge cases, extreme values, custom types, and performance benchmarks (10 k elements: insert ~70 ms, search ~25 ms).</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">C++20</span>
+            <span class="tag">Templates</span>
+            <span class="tag">Concepts</span>
+            <span class="tag">Smart Pointers</span>
+            <span class="tag">Data Structures</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Sorting Algorithms</span>
+            <span class="entry-date">2024</span>
+          </div>
+          <div class="entry-sub">
+            <a href="https://github.com/assam4/Algorithms" target="_blank">github.com/assam4/Algorithms</a>
+          </div>
+          <ul>
+            <li>Clean C++ implementations of Bubble Sort, Quick Sort, and Selection Sort with iterative refinements.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">Algorithms</span>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- Education -->
+      <section>
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">42 School — C++ Curriculum (cpp00 – cpp09)</span>
+            <span class="entry-date">2024 – 2026</span>
+          </div>
+          <div class="entry-sub">Peer-to-peer project-based programme</div>
+          <ul>
+            <li>Ten progressive modules covering OOP, inheritance, polymorphism, templates, STL containers, and iterators.</li>
+            <li>Advanced topics: Unix signals, file I/O, exception handling, design patterns, and custom allocators.</li>
+            <li>Each module evaluated through peer code review — strong emphasis on clean, standard-compliant C++.</li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ═══ SIDEBAR ════════════════════════════ -->
+    <aside class="sidebar">
+
+      <section>
+        <h2>Technical Skills</h2>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Systems</div>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">C++20</span>
+            <span class="tag">STL</span>
+            <span class="tag">Templates</span>
+            <span class="tag">Concepts</span>
+            <span class="tag">Smart Pointers</span>
+            <span class="tag">RAII</span>
+            <span class="tag">Multithreading</span>
+            <span class="tag">Unix Signals</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Backend</div>
+          <div class="tags">
+            <span class="tag">TypeScript</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Fastify</span>
+            <span class="tag">WebSockets</span>
+            <span class="tag">REST API</span>
+            <span class="tag">JWT</span>
+            <span class="tag">OAuth 2.0</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Frontend / Mobile</div>
+          <div class="tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">React</span>
+            <span class="tag">React Native</span>
+            <span class="tag">Expo</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Database</div>
+          <div class="tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Prisma ORM</span>
+            <span class="tag">Schema design</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">Tooling</div>
+          <div class="tags">
+            <span class="tag">Git</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Bash</span>
+            <span class="tag">pnpm</span>
+            <span class="tag">Turborepo</span>
+            <span class="tag">Vitest</span>
+            <span class="tag">ESLint</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-label">CS Fundamentals</div>
+          <div class="tags">
+            <span class="tag">Data Structures</span>
+            <span class="tag">Algorithms</span>
+            <span class="tag">Design Patterns</span>
+            <span class="tag">OOP</span>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Languages</h2>
+        <div class="entry-sub" style="font-size:.88rem;">
+          Armenian — Native<br>
+          Russian — Fluent<br>
+          English — Professional
+        </div>
+      </section>
+
+    </aside>
+
+  </div><!-- /body -->
+</div><!-- /page -->
+</body>
+</html>
