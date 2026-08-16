@@ -18,15 +18,15 @@ Software engineer with a strong foundation in systems programming (C/C++20) and 
 
 ### [Blot Club](https://github.com/assam4/Blot_Club) &nbsp;·&nbsp; 2025 – present
 
-Real-time multiplayer Armenian Blot card game — pnpm + Turborepo monorepo.
+Armenian Blot card game platform — pnpm + Turborepo monorepo.
 
-- Architected a monorepo spanning **web, mobile, and server** apps with five shared packages: `types`, `game-logic`, `ui`, `api-client`, `config`.
-- Built the back-end with **Fastify 5**: JWT + refresh-token auth, Argon2 password hashing, Google / Facebook / VK OAuth, rate limiting, CORS, and auto-generated Swagger docs.
-- Designed the **PostgreSQL schema** via Prisma ORM — users, OAuth accounts, refresh tokens, game rooms, and seats with proper indexes.
-- Implemented real-time gameplay over **WebSockets**; game rules isolated in a framework-agnostic `game-logic` package.
-- Built the **Next.js App Router** web client and an **Expo React Native** mobile client sharing UI components and types.
+- Designed the **monorepo architecture** with Turborepo — web app, server, and shared packages (types, ui, game-logic, api-client, config) with strict dependency rules and no circular imports.
+- Implemented a complete **authentication system** on Fastify 5: JWT access + refresh-token rotation, Argon2 password hashing, Google / Facebook / VK OAuth 2.0, rate limiting, and Swagger-documented endpoints.
+- Modelled the **PostgreSQL schema** with Prisma ORM — users, OAuth accounts, refresh tokens, game rooms, and room seats — with cuid IDs, proper indexes, and relational constraints.
+- Built the **Next.js App Router** frontend following **atomic design** — atoms, molecules, and organisms — keeping UI components composable and independently testable.
+- Implemented **auth routing**: login, registration, and OAuth callback flows with server-side session validation and protected-route middleware.
 
-`TypeScript` `Next.js` `React Native` `Fastify` `WebSockets` `PostgreSQL` `Prisma` `JWT / OAuth` `Turborepo`
+`TypeScript` `Next.js` `Atomic Design` `Fastify` `JWT / OAuth` `PostgreSQL` `Prisma` `Turborepo`
 
 ---
 
