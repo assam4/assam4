@@ -22,31 +22,56 @@ Real-time multiplayer Armenian Blot card game — pnpm + Turborepo monorepo.
 
 - Architected a monorepo spanning **web, mobile, and server** apps with five shared packages: `types`, `game-logic`, `ui`, `api-client`, `config`.
 - Built the back-end with **Fastify 5**: JWT + refresh-token auth, Argon2 password hashing, Google / Facebook / VK OAuth, rate limiting, CORS, and auto-generated Swagger docs.
-- Designed the **PostgreSQL schema** using Prisma ORM — users, OAuth accounts, refresh tokens, game rooms, and seats, with proper indexes and constraints.
-- Implemented real-time gameplay over **WebSockets**; game rules and state transitions isolated in a framework-agnostic `game-logic` package.
-- Developed the **Next.js App Router** web client and an **Expo React Native** mobile client sharing UI components and types.
-- Integration tests with **Vitest + Supertest**; code quality enforced with ESLint and Prettier.
+- Designed the **PostgreSQL schema** via Prisma ORM — users, OAuth accounts, refresh tokens, game rooms, and seats with proper indexes.
+- Implemented real-time gameplay over **WebSockets**; game rules isolated in a framework-agnostic `game-logic` package.
+- Built the **Next.js App Router** web client and an **Expo React Native** mobile client sharing UI components and types.
 
-`TypeScript` `Next.js` `React Native` `Fastify` `WebSockets` `PostgreSQL` `Prisma` `JWT / OAuth` `Turborepo` `Vitest`
+`TypeScript` `Next.js` `React Native` `Fastify` `WebSockets` `PostgreSQL` `Prisma` `JWT / OAuth` `Turborepo`
+
+---
+
+### [FitSpace](https://github.com/assam4/FitSpace) &nbsp;·&nbsp; 2025
+
+Responsive fitness landing page.
+
+- Built with **React 19 + Vite 8** featuring an auto-playing banner slider, sticky navigation, and split content sections.
+- Integrated **React Router DOM 7** for client-side routing; used **Oxlint** for fast, strict linting.
+
+`React 19` `Vite` `React Router` `JavaScript` `CSS`
+
+---
+
+### [Minishell — Unix Shell in C](https://github.com/assam4/Shell_Basic_Implementation) &nbsp;·&nbsp; 2024 – 2025
+
+Basic shell implementation replicating bash/zsh core behaviour.
+
+- Implements command parsing, process execution, environment variable management, I/O redirection, pipelines, and here-doc support.
+- Structured into eight modules — lexer, parser, runtime, builtins, environment, optimization, shell core, and `libft` — for clear separation of concerns.
+- Built-in commands: `cd`, `echo`, `pwd`, `export`, `unset`, `env`, `exit`; input handling via the **readline** library.
+
+`C` `Unix` `Processes` `Signals` `I/O Redirection` `Makefile`
 
 ---
 
 ### [B-Tree — C++20 Template Library](https://github.com/assam4/B-Tree) &nbsp;·&nbsp; 2025
 
-- Generic B-Tree implemented in **modern C++20** using concepts, constraints, and full template specialisation.
-- Custom `WrapperType<T>` provides optional-like semantics, explicit conversions, and full comparison operators — enforced at compile-time via C++20 concepts.
-- **O(log n)** search and insertion with automatic node splitting and rebalancing; memory managed via **RAII / smart pointers**.
-- Test suite covers edge cases, extreme values, custom types, and benchmarks (10 k elements: insert ≈70 ms, search ≈25 ms).
+- Generic B-Tree in **modern C++20** using concepts, constraints, and full template specialisation.
+- Custom `WrapperType<T>` provides optional-like semantics and full comparison operators, enforced at compile-time via C++20 concepts.
+- **O(log n)** search and insertion with automatic node splitting; memory managed via RAII / smart pointers.
 
 `C++20` `Templates` `Concepts` `Smart Pointers` `Data Structures`
 
 ---
 
-### [Sorting Algorithms](https://github.com/assam4/Algorithms) &nbsp;·&nbsp; 2024
+### [DataScope — Async CSV Parsing Library](https://github.com/assam4/DataScope) &nbsp;·&nbsp; 2025
 
-Clean C++ implementations of Bubble Sort, Quick Sort, and Selection Sort with iterative refinements.
+High-performance C++20/23 library for large-scale CSV data processing.
 
-`C++` `Algorithms`
+- Designed a **SelectiveStorage** system using compile-time template specialisation and Empty Base Optimization — unused fields consume zero memory.
+- Implemented **asynchronous multi-threaded parsing** with a configurable thread pool; achieved ~490 k rows/second on 250+ MB datasets.
+- Zero-cost abstractions: all field selection decisions happen at compile time with no runtime overhead.
+
+`C++20/23` `Templates` `Multithreading` `CSV Parsing` `CMake` `Performance`
 
 ---
 
@@ -66,12 +91,12 @@ Peer-to-peer, project-based programme.
 
 | Domain | Technologies |
 |---|---|
-| **Systems** | C, C++20, STL, Templates, Concepts, Smart Pointers, RAII, Multithreading, Unix Signals |
+| **Systems / C++** | C, C++20/23, STL, Templates, Concepts, Smart Pointers, RAII, Multithreading, Unix Signals, Processes |
 | **Backend** | TypeScript, Node.js, Fastify, WebSockets, REST API, JWT, OAuth 2.0 |
-| **Frontend / Mobile** | Next.js (App Router), React, React Native, Expo |
-| **Database** | PostgreSQL, Prisma ORM, Schema design |
-| **Tooling** | Git, Linux, Bash, pnpm, Turborepo, Vitest, ESLint, Prettier |
-| **CS Fundamentals** | Data Structures, Algorithms, Design Patterns, OOP |
+| **Frontend / Mobile** | React 19, Next.js (App Router), React Native, Expo, Vite |
+| **Database** | PostgreSQL, Prisma ORM |
+| **Tooling** | Git, Linux, Bash, CMake, Make, pnpm, Turborepo, Vitest, ESLint |
+| **CS Fundamentals** | Data Structures, Algorithms, Design Patterns, OOP, Concurrency |
 
 ---
 

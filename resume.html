@@ -244,12 +244,11 @@
             <a href="https://github.com/assam4/Blot_Club" target="_blank">github.com/assam4/Blot_Club</a>
           </div>
           <ul>
-            <li>Architected a pnpm + Turborepo monorepo spanning <strong>web, mobile, and server</strong> apps and five shared packages (types, game-logic, ui, api-client, config).</li>
+            <li>Architected a pnpm + Turborepo monorepo spanning <strong>web, mobile, and server</strong> apps with five shared packages (types, game-logic, ui, api-client, config).</li>
             <li>Built the back-end with <strong>Fastify 5</strong>: JWT + refresh-token auth, Argon2 password hashing, Google / Facebook / VK OAuth, rate limiting, CORS, and auto-generated Swagger docs.</li>
-            <li>Designed the <strong>PostgreSQL schema</strong> with Prisma ORM — users, OAuth accounts, refresh tokens, game rooms, and seats with proper indexes and constraints.</li>
-            <li>Implemented real-time gameplay over <strong>WebSockets</strong>; game rules and state transitions isolated in a framework-agnostic <code>game-logic</code> package.</li>
-            <li>Developed the <strong>Next.js App Router</strong> web client and an <strong>Expo React Native</strong> mobile client sharing UI components and types.</li>
-            <li>Wrote integration tests with <strong>Vitest + Supertest</strong>; enforced code quality with ESLint and Prettier across the monorepo.</li>
+            <li>Designed the <strong>PostgreSQL schema</strong> via Prisma ORM — users, OAuth accounts, refresh tokens, game rooms, and seats with proper indexes.</li>
+            <li>Implemented real-time gameplay over <strong>WebSockets</strong>; game rules isolated in a framework-agnostic <code>game-logic</code> package.</li>
+            <li>Built the <strong>Next.js App Router</strong> web client and an <strong>Expo React Native</strong> mobile client sharing UI components and types.</li>
           </ul>
           <div class="tags">
             <span class="tag">TypeScript</span>
@@ -261,7 +260,53 @@
             <span class="tag">Prisma</span>
             <span class="tag">JWT / OAuth</span>
             <span class="tag">Turborepo</span>
-            <span class="tag">Vitest</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">FitSpace</span>
+            <span class="entry-date">2025</span>
+          </div>
+          <div class="entry-sub">
+            Fitness landing page &nbsp;·&nbsp;
+            <a href="https://github.com/assam4/FitSpace" target="_blank">github.com/assam4/FitSpace</a>
+          </div>
+          <ul>
+            <li>Built a responsive fitness landing page with <strong>React 19 + Vite 8</strong>, featuring an auto-playing banner slider, sticky navigation, and split content sections.</li>
+            <li>Integrated <strong>React Router DOM 7</strong> for client-side routing and used <strong>Oxlint</strong> for fast, strict linting.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">React 19</span>
+            <span class="tag">Vite</span>
+            <span class="tag">React Router</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">CSS</span>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <span class="entry-title">Minishell — Unix Shell in C</span>
+            <span class="entry-date">2024 – 2025</span>
+          </div>
+          <div class="entry-sub">
+            Basic shell implementation &nbsp;·&nbsp;
+            <a href="https://github.com/assam4/Shell_Basic_Implementation" target="_blank">github.com/assam4/Shell_Basic_Implementation</a>
+          </div>
+          <ul>
+            <li>Implemented a functional Unix shell in C replicating core features of bash/zsh: command parsing, process execution, environment variable management, and I/O redirection.</li>
+            <li>Structured into eight modules — lexer, parser, runtime, builtins, environment, optimization, shell core, and <code>libft</code> — for maintainability and separation of concerns.</li>
+            <li>Built-in commands: <code>cd</code>, <code>echo</code>, <code>pwd</code>, <code>export</code>, <code>unset</code>, <code>env</code>, <code>exit</code>; here-doc support and pipeline chaining.</li>
+            <li>Used the <strong>readline</strong> library for input handling and history management.</li>
+          </ul>
+          <div class="tags">
+            <span class="tag">C</span>
+            <span class="tag">Unix</span>
+            <span class="tag">Processes</span>
+            <span class="tag">Signals</span>
+            <span class="tag">I/O Redirection</span>
+            <span class="tag">Makefile</span>
           </div>
         </div>
 
@@ -275,9 +320,8 @@
           </div>
           <ul>
             <li>Implemented a generic B-Tree in <strong>modern C++20</strong> using concepts, constraints, and full template specialisation.</li>
-            <li>Designed a custom <code>WrapperType&lt;T&gt;</code> providing optional-like semantics, explicit conversions, and full comparison operators — enforced at compile-time via C++20 concepts.</li>
-            <li>Achieved <strong>O(log n)</strong> search and insertion with automatic node splitting and rebalancing; memory managed exclusively through <strong>RAII / smart pointers</strong>.</li>
-            <li>Comprehensive test suite covers edge cases, extreme values, custom types, and performance benchmarks (10 k elements: insert ~70 ms, search ~25 ms).</li>
+            <li>Designed a custom <code>WrapperType&lt;T&gt;</code> providing optional-like semantics and full comparison operators, enforced at compile-time via C++20 concepts.</li>
+            <li>Achieved <strong>O(log n)</strong> search and insertion with automatic node splitting; memory managed exclusively through RAII / smart pointers.</li>
           </ul>
           <div class="tags">
             <span class="tag">C++20</span>
@@ -290,18 +334,26 @@
 
         <div class="entry">
           <div class="entry-header">
-            <span class="entry-title">Sorting Algorithms</span>
-            <span class="entry-date">2024</span>
+            <span class="entry-title">DataScope — Async CSV Parsing Library</span>
+            <span class="entry-date">2025</span>
           </div>
           <div class="entry-sub">
-            <a href="https://github.com/assam4/Algorithms" target="_blank">github.com/assam4/Algorithms</a>
+            High-performance C++20/23 CSV library &nbsp;·&nbsp;
+            <a href="https://github.com/assam4/DataScope" target="_blank">github.com/assam4/DataScope</a>
           </div>
           <ul>
-            <li>Clean C++ implementations of Bubble Sort, Quick Sort, and Selection Sort with iterative refinements.</li>
+            <li>Built a high-performance C++20/23 library for parsing and processing large-scale CSV data (financial market order books and trade records).</li>
+            <li>Designed a <strong>SelectiveStorage</strong> system using compile-time template specialisation and Empty Base Optimization — unused fields consume zero memory.</li>
+            <li>Implemented <strong>asynchronous multi-threaded parsing</strong> with a configurable thread pool; achieved ~490 k rows/second throughput on 250+ MB datasets.</li>
+            <li>Zero-cost abstractions: all field selection decisions happen at compile time, no runtime overhead for unused fields.</li>
           </ul>
           <div class="tags">
-            <span class="tag">C++</span>
-            <span class="tag">Algorithms</span>
+            <span class="tag">C++20/23</span>
+            <span class="tag">Templates</span>
+            <span class="tag">Multithreading</span>
+            <span class="tag">CSV Parsing</span>
+            <span class="tag">CMake</span>
+            <span class="tag">Performance</span>
           </div>
         </div>
 
@@ -333,10 +385,10 @@
         <h2>Technical Skills</h2>
 
         <div class="skill-group">
-          <div class="skill-group-label">Systems</div>
+          <div class="skill-group-label">Systems / C++</div>
           <div class="tags">
             <span class="tag">C</span>
-            <span class="tag">C++20</span>
+            <span class="tag">C++20/23</span>
             <span class="tag">STL</span>
             <span class="tag">Templates</span>
             <span class="tag">Concepts</span>
@@ -344,6 +396,7 @@
             <span class="tag">RAII</span>
             <span class="tag">Multithreading</span>
             <span class="tag">Unix Signals</span>
+            <span class="tag">Processes</span>
           </div>
         </div>
 
@@ -363,10 +416,11 @@
         <div class="skill-group">
           <div class="skill-group-label">Frontend / Mobile</div>
           <div class="tags">
+            <span class="tag">React 19</span>
             <span class="tag">Next.js</span>
-            <span class="tag">React</span>
             <span class="tag">React Native</span>
             <span class="tag">Expo</span>
+            <span class="tag">Vite</span>
           </div>
         </div>
 
@@ -375,7 +429,6 @@
           <div class="tags">
             <span class="tag">PostgreSQL</span>
             <span class="tag">Prisma ORM</span>
-            <span class="tag">Schema design</span>
           </div>
         </div>
 
@@ -385,10 +438,11 @@
             <span class="tag">Git</span>
             <span class="tag">Linux</span>
             <span class="tag">Bash</span>
+            <span class="tag">CMake</span>
+            <span class="tag">Make</span>
             <span class="tag">pnpm</span>
             <span class="tag">Turborepo</span>
             <span class="tag">Vitest</span>
-            <span class="tag">ESLint</span>
           </div>
         </div>
 
@@ -399,6 +453,7 @@
             <span class="tag">Algorithms</span>
             <span class="tag">Design Patterns</span>
             <span class="tag">OOP</span>
+            <span class="tag">Concurrency</span>
           </div>
         </div>
       </section>
